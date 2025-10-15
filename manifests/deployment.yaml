@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ourapp
+  labels:
+    app: ourapp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ourapp
+  template:
+    metadata:
+      labels:
+        app: ourapp
+    spec:
+      containers:
+      - name: ourapp
+        image: malvex/ourapp:0.0.1
+        ports:
+        - containerPort: 8000
