@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: ourapp
-        image: malvex/ourapp:0.0.1
+        image: malvex/ourapp:0.0.2
         ports:
         - containerPort: 8000
